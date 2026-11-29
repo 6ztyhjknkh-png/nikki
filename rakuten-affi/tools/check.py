@@ -20,7 +20,12 @@ NG_WORDS = [
 # 楽天公式以外の短縮URL（guide.md 2章）
 SHORTENERS = ["bit.ly", "tinyurl.com", "t.co/", "goo.gl", "ow.ly", "is.gd", "cutt.ly"]
 ALLOWED_IMG_SIZES = {"400", "300", "240", "128", "80", "64"}
-PR_LINE = "この記事には広告（楽天アフィリエイト）を含みます"
+# 買わずに書く方針（design.md 0章）なので、体験したように見える言い回しは虚偽表示になる
+EXPERIENCE_WORDS = [
+    "食べてみ", "飲んでみ", "食べた", "飲んだ", "食べ比べ", "飲み比べ", "買ってみ", "買った",
+    "使ってみ", "実際に使", "試してみ", "レシート", "リピ買い", "おいしかった", "美味しかった",
+]
+PR_LINE ="この記事には広告（楽天アフィリエイト）を含みます"
 MAX_RAKUTEN_LINKS = 5
 MAX_INTERNAL_LINKS = 3
 PLACEHOLDER = re.compile(r"\{\{楽天:([^}]+)\}\}")
@@ -59,6 +64,11 @@ def check(text: str) -> tuple[list[str], list[str]]:
         for m in re.finditer(re.escape(word), plain):
             line_no = plain[: m.start()].count("\n") + 1
             errors.append(f"{line_no}行目: NG表現「{word}」")
+
+    for word in EXPERIENCE_WORDS:
+        for m in re.finditer(re.escape(word), plain):
+            line_no = plain[: m.start()].count("\n") + 1
+            errors.append(f"{line_no}行目: 体験表現「{word}」（買っていない商品の体験は書かない）")
 
     # 短縮URL
     for s in SHORTENERS:
