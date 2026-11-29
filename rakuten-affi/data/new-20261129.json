@@ -1,0 +1,677 @@
+{
+ "fetched_at": "2026-11-29T20:34+09:00",
+ "items": [
+  {
+   "chain": "セブン‐イレブン",
+   "name": "アメリカンクラブハウスサンド",
+   "price_tax_in": 529,
+   "launch": "2026年11月25日（水）",
+   "area": "青森県、岩手県、宮城県、秋田県、山形県、関東、甲信越、北陸、東海、中国、四国、九州、沖縄",
+   "url": "https://www.sej.co.jp/products/a/item/054155/kyushu/"
+  },
+  {
+   "chain": "セブン‐イレブン",
+   "name": "コク旨たまごサラダロール",
+   "price_tax_in": 149,
+   "launch": "2026年11月28日（土）",
+   "area": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
+   "url": "https://www.sej.co.jp/products/a/item/054158/kyushu/"
+  },
+  {
+   "chain": "セブン‐イレブン",
+   "name": "バゲット ごぼうサラダ＆チキン",
+   "price_tax_in": 376,
+   "launch": "2026年11月24日（火）",
+   "area": "九州",
+   "url": "https://www.sej.co.jp/products/a/item/054167/kyushu/"
+  },
+  {
+   "chain": "セブン‐イレブン",
+   "name": "バゲット パストラミ＆カマンベール",
+   "price_tax_in": 430,
+   "launch": "2026年11月25日（水）",
+   "area": "北海道、茨城県、甲信越、北陸、九州",
+   "url": "https://www.sej.co.jp/products/a/item/054148/kyushu/"
+  },
+  {
+   "chain": "セブン‐イレブン",
+   "name": "鰹香る旨みつゆきつねそば",
+   "price_tax_in": 518,
+   "launch": "2026年11月25日（水）",
+   "area": "山口県、九州",
+   "url": "https://www.sej.co.jp/products/a/item/092083/kyushu/"
+  },
+  {
+   "chain": "セブン‐イレブン",
+   "name": "モチっと麺の濃厚旨辛 汁なし担々麺",
+   "price_tax_in": 594,
+   "launch": "2026年11月25日（水）",
+   "area": "山口県、九州",
+   "url": "https://www.sej.co.jp/products/a/item/091435/kyushu/"
+  },
+  {
+   "chain": "セブン‐イレブン",
+   "name": "焦がしチーズの明太マヨドリア",
+   "price_tax_in": 486,
+   "launch": "2026年11月25日（水）",
+   "area": "九州",
+   "url": "https://www.sej.co.jp/products/a/item/092084/kyushu/"
+  },
+  {
+   "chain": "セブン‐イレブン",
+   "name": "１／２日分の野菜 ちゃんぽんスープ",
+   "price_tax_in": 365,
+   "launch": "2026年11月25日（水）",
+   "area": "九州",
+   "url": "https://www.sej.co.jp/products/a/item/106177/kyushu/"
+  },
+  {
+   "chain": "セブン‐イレブン",
+   "name": "海老と明太子スパゲティサラダ",
+   "price_tax_in": 279,
+   "launch": "2026年11月25日（水）",
+   "area": "静岡県、九州",
+   "url": "https://www.sej.co.jp/products/a/item/105750/kyushu/"
+  },
+  {
+   "chain": "セブン‐イレブン",
+   "name": "ポン酢で食べる砂ずりと玉ねぎスライス",
+   "price_tax_in": 322,
+   "launch": "2026年11月25日（水）",
+   "area": "九州",
+   "url": "https://www.sej.co.jp/products/a/item/106181/kyushu/"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "久世福商店監修 だしむすび 本枯節おかかマヨネーズ",
+   "price_tax_in": 181,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/omusubi/0411783.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "焼おむすび 牛焼肉",
+   "price_tax_in": 258,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/omusubi/0412087.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "久世福商店監修 だしむすび 鶏そぼろ",
+   "price_tax_in": 198,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/omusubi/0412070.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "焼おむすび 銀鮭",
+   "price_tax_in": 238,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/omusubi/0412094.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "ぱくっと寿司 海老マヨネーズ",
+   "price_tax_in": 268,
+   "launch": "",
+   "area": "東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/sushi/0510561.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "ごろっとりんごとチーズのパン",
+   "price_tax_in": 178,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州",
+   "url": "https://www.family.co.jp/goods/bread/1533149.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "どかっと満足パン（グラタンコロッケ）",
+   "price_tax_in": 250,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州",
+   "url": "https://www.family.co.jp/goods/bread/1523287.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "トリプルチョコデニッシュ4個入",
+   "price_tax_in": 200,
+   "launch": "",
+   "area": "東北、関東、東海、北陸、関西、中国・四国、九州",
+   "url": "https://www.family.co.jp/goods/bread/1511260.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "大盛 辛みそまぜそば",
+   "price_tax_in": 498,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/noodle/0812542.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "増量 北海道仕込みの4種味噌 味噌ラーメン",
+   "price_tax_in": 538,
+   "launch": "",
+   "area": "東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/noodle/0813228.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "1/3日分野菜のちゃんぽん",
+   "price_tax_in": 598,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州",
+   "url": "https://www.family.co.jp/goods/noodle/0813242.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "増量 大盛 明太子スパゲティ",
+   "price_tax_in": 598,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/pasta/0821629.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "トマトドレで食べる！ベーコンのパスタサラダ",
+   "price_tax_in": 298,
+   "launch": "",
+   "area": "東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/salad/1222418.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "コーンと枝豆のサラダ",
+   "price_tax_in": 213,
+   "launch": "",
+   "area": "東北、関東、東海、北陸、関西、中国・四国、九州",
+   "url": "https://www.family.co.jp/goods/salad/1212594.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "【「BE:FIRST」コラボ】バジルチキン",
+   "price_tax_in": 348,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/sidedishes/1130119.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "あい鴨スティックパストラミ",
+   "price_tax_in": 212,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/sidedishes/2232577.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "厚揚げと大根の和風あんかけ",
+   "price_tax_in": 428,
+   "launch": "",
+   "area": "東北、関東、東海、北陸、関西、中国・四国、九州",
+   "url": "https://www.family.co.jp/goods/sidedishes/1170979.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "あんがからんだ里いも鶏そぼろ",
+   "price_tax_in": 189,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州",
+   "url": "https://www.family.co.jp/goods/sidedishes/2236728.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "スライムまん（てりやき味）",
+   "price_tax_in": 258,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/chukaman/0240680.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "【「BE:FIRST」コラボ】抹茶のタルト",
+   "price_tax_in": 298,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/dessert/1944051.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "いちごとミルクのスティックケーキ",
+   "price_tax_in": 165,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州",
+   "url": "https://www.family.co.jp/goods/dessert/1954838.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "ワッフルドッグ カスタード",
+   "price_tax_in": 198,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/baked_sweets/1320060.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "純連監修 香味正油ラーメン",
+   "price_tax_in": 288,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/processed_foods/3814666.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "鰹だしが利いたカレーうどん",
+   "price_tax_in": 182,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/processed_foods/3816202.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "のむヨーグルト 長野県産ふじりんご",
+   "price_tax_in": 199,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/drink/1730975.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "サントリー グレープパンチ 500ml",
+   "price_tax_in": 257,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/alcohol/5631094.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "サントリー グレープパンチ 350ml",
+   "price_tax_in": 189,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/alcohol/5630608.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "森永製菓 ラムレーズンサンドアイス",
+   "price_tax_in": 275,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/ice/3464298.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "ゴディバ ガトーショコラ",
+   "price_tax_in": 399,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/ice/3431030.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "サンリオキャラクターズ ぷぎゅみ",
+   "price_tax_in": 226,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/4750208.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "ちょこぶろっくしーるカミオジャパンキャラクターズ",
+   "price_tax_in": 330,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/4790938.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "アオのハコ カードソフトクッキー",
+   "price_tax_in": 198,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/4792338.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "こびとづかんぎゅうぶらりんマスコット",
+   "price_tax_in": 440,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/4793755.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "サンリオキャラクターズ キラッキラ★ペンダントVol.3",
+   "price_tax_in": 418,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/4798699.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "ドラゴンクエストふくびき所スペシャル～モンスターマスターと仲間たち編～",
+   "price_tax_in": 790,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/7912801.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "一番くじ ドラゴンボール Fantastic Adventure 3",
+   "price_tax_in": 800,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/7916830.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "ポケモンカードゲーム MEGA 拡張パック 「ハドウシーカー」",
+   "price_tax_in": 200,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/7969560.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "FamilyMart ファミマの看板デジタル時計BOOK",
+   "price_tax_in": 3949,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/6391546.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "KINGDOM HEARTS 25th ANNIVERSARY CUP COFFEE TUMBLER BOOK 予感",
+   "price_tax_in": 3465,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/6391553.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "KINGDOM HEARTS 25th ANNIVERSARY CUP COFFEE TUMBLER BOOK 境界",
+   "price_tax_in": 3465,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/6391560.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "KINGDOM HEARTS 25th ANNIVERSARY CUP COFFEE TUMBLER BOOK 雲海",
+   "price_tax_in": 3465,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/6391577.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "KINGDOM HEARTS 25th ANNIVERSARY CUP COFFEE TUMBLER BOOK 集結",
+   "price_tax_in": 3465,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/6391584.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "ラスカルwith名⾺VVコレクション 2連アクリルキーホルダー",
+   "price_tax_in": 990,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/7938221.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "『劇場版 薬屋のひとりごと 亡妃の秘宝』ハンドクリーム 猫猫",
+   "price_tax_in": 880,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/7937279.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "『劇場版 薬屋のひとりごと 亡妃の秘宝』ハンドクリーム 壬氏",
+   "price_tax_in": 880,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/7937798.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "ドラゴンクエストチョコボックスボックスフィギュアコレクション",
+   "price_tax_in": 385,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/4799542.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "『劇場版 薬屋のひとりごと 亡妃の秘宝』 Pictas",
+   "price_tax_in": 330,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/7965401.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "にじさんじポップコーン4",
+   "price_tax_in": 253,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/4796145.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "ドラゴンクエストモンスターズ4チップス うすしお味",
+   "price_tax_in": 275,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/4795803.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "薬屋のひとりごと アクリルスタンド",
+   "price_tax_in": 1870,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/6391522.html"
+  },
+  {
+   "chain": "ファミリーマート",
+   "name": "薬屋のひとりごと タッセルキーホルダー",
+   "price_tax_in": 990,
+   "launch": "",
+   "area": "北海道、東北、関東、東海、北陸、関西、中国・四国、九州、沖縄",
+   "url": "https://www.family.co.jp/goods/charakuji/6391539.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "Uchi Café×ゴディバ どらもっち ダブルショコラ",
+   "price_tax_in": 400,
+   "launch": "2026-12-01",
+   "area": "全国",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1535009_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "Uchi Café×ゴディバ ショコラロールケーキ",
+   "price_tax_in": 430,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※沖縄地域のローソンでは495円(税込)となります。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1535008_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "プレミアムロールケーキ とろける2層のミルクティー",
+   "price_tax_in": 248,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※沖縄地域のローソンでは279円(税込)となります。 ※東北・新潟地域のローソンではお取り扱いしておりません。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1535007_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "もちぷよ(生チョコ)",
+   "price_tax_in": 157,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※沖縄地域のローソンではお取り扱いしておりません。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1535006_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "からあげクン 黄金チキン味",
+   "price_tax_in": 298,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※ナチュラルローソンではお取り扱いしておりません。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1535003_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "からあげクン 黄金チキンレッド味",
+   "price_tax_in": 298,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※ナチュラルローソンではお取り扱いしておりません。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1535002_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "クランベリーとホワイトチョコのスコーン 4個入",
+   "price_tax_in": 246,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※沖縄地域のローソンではお取り扱いしておりません。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1534967_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "ローストビーフとたまごBOX",
+   "price_tax_in": 473,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※ナチュラルローソンではお取り扱いしておりません。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1535004_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "ローストビーフ＆トリュフ薫るポテトサラダ",
+   "price_tax_in": 367,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1534965_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "1食分の野菜が摂れる サラダスープ チキンコンソメ(パスタ入り)",
+   "price_tax_in": 497,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※ナチュラルローソンではお取り扱いしておりません。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1534964_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "明太唐揚のり弁当",
+   "price_tax_in": 545,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※近畿地域のローソン、ナチュラルローソンではお取り扱いしておりません。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1534956_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "旨塩だれの炙り豚カルビ弁当(麦入りご飯)",
+   "price_tax_in": 545,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1534955_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "のむヨーグルト Mottainaiバナナ",
+   "price_tax_in": 198,
+   "launch": "2026-12-01",
+   "area": "全国",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1535001_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "濃厚グラタンコロッケバーガー",
+   "price_tax_in": 427,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※熱量は参照値となります。 ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1535017_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "コマキンパ(ツナたくあん・小松菜ナムルキムチ)",
+   "price_tax_in": 441,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1534951_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "コーヒー 無糖",
+   "price_tax_in": 362,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※沖縄地域のローソンではお取り扱いしておりません。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1535000_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "有楽製菓 ダブルのサンダーひとくちサイズ いちご＆バター",
+   "price_tax_in": 200,
+   "launch": "2026-12-01",
+   "area": "全国",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1534999_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "ロッテ ACUOボール アクアマスカットパウチ",
+   "price_tax_in": 214,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※ナチュラルローソンではお取り扱いしておりません。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1534998_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "徳島産業 抹茶あずき",
+   "price_tax_in": 238,
+   "launch": "2026-12-01",
+   "area": "全国",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1534997_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "森永乳業 森永の焼プリンアイス",
+   "price_tax_in": 268,
+   "launch": "2026-12-01",
+   "area": "全国",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1534962_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "明治 アーモンドチョコレートアイスバー",
+   "price_tax_in": 235,
+   "launch": "2026-12-01",
+   "area": "全国（注記: ※ナチュラルローソンではお取り扱いしておりません。）",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1534961_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "サンヨー食品 サッポロ一番 札幌ラーメンみそ吟監修 味噌バター風コーンラーメン",
+   "price_tax_in": 288,
+   "launch": "2026-12-01",
+   "area": "全国",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1535016_1996.html"
+  },
+  {
+   "chain": "ローソン",
+   "name": "ブルックラディ ブルックラディハイボール",
+   "price_tax_in": 628,
+   "launch": "2026-12-01",
+   "area": "全国",
+   "url": "https://www.lawson.co.jp/recommend/original/detail/1534948_1996.html"
+  }
+ ]
+}
